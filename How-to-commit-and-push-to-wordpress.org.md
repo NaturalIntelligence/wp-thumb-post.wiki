@@ -24,3 +24,4 @@ git rebase --onto trunk master~3 master
 ```
 
 This [link](http://brandon.dimcheff.com/2009/01/04/commit-a-linear-git-history-to-subversion.html) is useful
+And [this](https://gist.github.com/kasparsd/3749872) for all complete steps without troubleshooting
