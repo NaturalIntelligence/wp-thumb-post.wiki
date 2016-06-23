@@ -5,6 +5,15 @@ git svn dcommit
 
 It'll ask for password or username & password you use to login on wordpress.org
 
+Once your changes are commit to [trunk](http://plugins.svn.wordpress.org/amty-thumb-recent-post/trunk/) then make a tag
+```
+git tag v8.1.4
+
+git svn tag v8.1.4
+```
+
+You can check [here](http://plugins.svn.wordpress.org/amty-thumb-recent-post/tags/) to confirm it is created properly
+
 But if you have done some changes directly in wordpress then they need to be merged to git repo first. For that;
 
 ```
